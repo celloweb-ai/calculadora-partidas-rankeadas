@@ -1,0 +1,30 @@
+{
+  "name": "calculadora-partidas-rankeadas",
+  "version": "1.0.0",
+  "description": "Desafio DIO - Calculadora de Partidas Rankeadas com classificação por nível",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "exemplos": "node exemplos.js"
+  },
+  "keywords": [
+    "javascript",
+    "dio",
+    "bootcamp",
+    "desafio",
+    "calculadora",
+    "rankeadas",
+    "partidas",
+    "classificacao"
+  ],
+  "author": "Marcus Vasconcellos <marcus@vasconcellos.net.br>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/celloweb-ai/calculadora-partidas-rankeadas.git"
+  },
+  "bugs": {
+    "url": "https://github.com/celloweb-ai/calculadora-partidas-rankeadas/issues"
+  },
+  "homepage": "https://github.com/celloweb-ai/calculadora-partidas-rankeadas#readme"
+}
